@@ -76,7 +76,6 @@ A complete scalable backend REST API built with **NestJS**, **PostgreSQL**, **Pr
 ---
 
 ## 📁 Project Structure
-## 📁 Project Structure
 
 ```bash
 src/
